@@ -7,8 +7,7 @@
   <p>
     <strong>Email:</strong> nick@datum-cyber-assurance.com<br>
     <strong>Web:</strong> datum-cyber-assurance.com<br>
-    <strong>LinkedIn:</strong> linkedin.com/in/[your-handle]<br>
-    <strong>GitHub:</strong> github.com/[your-handle]
+    <strong>GitHub:</strong> github.com/GitisforChampions
   </p>
 
   <p>
